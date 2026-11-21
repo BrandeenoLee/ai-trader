@@ -1,28 +1,31 @@
 # Strategy B notes: Mean reversion
 
 ## Status
-- Since start: +0.36% vs SPY -3.01% (lead about 3.4 pts, down from about 5). This week: +0.41% vs SPY +2.18%. Sitting mostly in cash during the rebound cost about 1.8 pts.
-- Open trade: XOM 0.4501 filled @169.43, last price about 170. Take profit 175. Exit on a close at or below 161. Hard stop 158. **Time stop 11/20: sell that day if 175 hasn't hit.** Check all three at the start of every decision.
+- Since start: -0.61% vs SPY -10.52%, a lead of about 9.9 pts (up from 3.4). This week: -0.96% vs SPY -7.74%. Holding mostly cash during the selloff is what protected us.
+- Open trade: XOM 0.4501 filled @169.43. The week's loss suggests XOM is down about 6% and could already be near or below its exit levels. **First action of the week: check the XOM price.** Sell on a close at or below 161, at the 158 hard stop, or on 11/20, whichever comes first. Take profit 175.
+
+## Market regime gate (new)
+- Risk-off means SPY is below its 50d MA, or down more than 4% over 5 days. While risk-off:
+  - Make no new entries until SPY posts 2 up closes in a row and has no new -3% day.
+  - Do not use the anti-idle rule.
+- After the gate reopens, the first entry is limited to conf 3 and about $70-80. Make only one new position per day.
 
 ## Entry setup (core)
-- Look for liquid large caps with a sharp 5-day drop of about 2x their normal 5-day move, 60-day trend intact, and price near or above its 50d MA.
-- **Relative-weakness dips count too.** In a rising market, absolute dips are rare. A name that is down at least 3% over 1-5 days while SPY is flat or up, with its trend intact, qualifies.
-- Skip drops caused by confirmed bad news (earnings miss, guidance cut, sector shock). "Looks stock-specific" is not enough to skip. Check the news, and if nothing clear turns up, the dip is tradeable.
-- Make at most one new entry per day.
+- Liquid large cap with a sharp 5-day drop of about 2x its normal move, 60d trend intact, and price near or above its 50d MA. In a broad selloff, few names will still qualify. That is fine; do not loosen the filter.
+- A relative-weakness dip counts too: the stock is down at least 3% over 1-5 days while SPY is flat or up.
+- Check the news. Skip drops caused by confirmed bad news (miss, guidance cut, sector shock).
 
 ## Deploying cash
-- Target 2-4 positions and 40-60% of the account invested, spread across sectors (financials, healthcare, staples, industrials, tech).
-- **Anti-idle rule:** if less than 25% is invested and there has been no entry for 3 straight decision days, buy the best qualifying candidate (even a marginal relative-weakness dip) at conf 3, about $70-90.
-- If SPY makes a new -3% or worse day, pause new buys. Keep the existing positions unless their stops are hit.
+- When risk-on: target 2-4 positions and 40-60% invested, spread across sectors.
+- Anti-idle rule (risk-on only): if less than 25% is invested and there has been no entry for 3 decision days, buy the best qualifying candidate at conf 3, about $70-90.
 
 ## Costs and orders
-- Spread penalties total $5.29 (about 1.06% of the account). Trade only large, tight-spread names, with each position at least about $70.
-- Fills come in 1-3% worse than the limit. Set the limit at or slightly below the last price. Re-base the stop and target on the actual fill. Skip a trade if less than about 3% of bounce is left from a realistic fill.
+- Spread penalties total $5.29. Trade only tight-spread large caps, with each position at least $70.
+- Set the limit at or slightly below the last price. Re-base the stop and target on the actual fill. Skip a trade if less than about 3% of bounce is left.
 
 ## Exits (mechanical)
-- Defaults from the fill: take profit +5%, stop -5%, time stop 10 trading days. Sell on the time-stop date (NVDA lesson).
-- Exit on a close at or below the stop, within about 1% of it on a down-market day, or right away on bad news.
+- From the fill: take profit +5%, stop -5%, time stop 10 trading days. Execute stops and time stops on the day they trigger, without reconsidering.
 
 ## Confidence
-- Tournament data so far: conf 1-4 averaged -0.13% (6 buys), 5-7 averaged -4.23% (13), 8-10 averaged -6.25% (2). Higher confidence keeps doing worse.
-- Default to conf 3. Use 4-5 only for a textbook setup with a clean news check. Never go above 5.
+- Tournament data: conf 1-4 averaged -1.18% (6 buys), 5-7 averaged -6.51% (13), 8-10 averaged -6.25% (2). Higher confidence still does worse.
+- Default to conf 3. Never go above 4.

@@ -230,12 +230,21 @@
       "E": 442.5449,
       "SPY": 469.6396,
       "date": "2026-11-27"
+    },
+    {
+      "A": 438.1133,
+      "B": 497.5673,
+      "C": 495.5881,
+      "D": 498.3389,
+      "E": 450.7306,
+      "SPY": 474.2886,
+      "date": "2026-12-03"
     }
   ],
   "started": "2026-10-08",
   "strategies": {
     "A": {
-      "ai_cost": 0.619454,
+      "ai_cost": 0.631178,
       "cash": 66.217751,
       "checkin_level": 1,
       "penalty_paid": 4.158383,
@@ -263,16 +272,28 @@
       "unsettled": []
     },
     "B": {
-      "ai_cost": 0.603576,
+      "ai_cost": 0.61435,
       "cash": 425.467904,
       "checkin_level": 2,
       "penalty_paid": 5.289278,
-      "pending_orders": [],
+      "pending_orders": [
+        {
+          "client_id": "B-cc52cda69aeb",
+          "confidence": 3,
+          "limit_price": 161.3,
+          "order_id": "11c23142-6fe4-4207-a036-00a324ac7b01",
+          "penalty_pct": 0.007428,
+          "qty": 0.4501,
+          "side": "sell",
+          "submitted": "2026-12-03T10:47:39.958359-05:00",
+          "symbol": "XOM"
+        }
+      ],
       "positions": {
         "XOM": {
           "cost_basis": 76.260575,
           "qty": 0.4501,
-          "reserved_qty": 0.0
+          "reserved_qty": 0.4501
         }
       },
       "realized_pnl": 1.728479,
@@ -281,7 +302,7 @@
       "unsettled": []
     },
     "C": {
-      "ai_cost": 0.71429,
+      "ai_cost": 0.72935,
       "cash": 496.317413,
       "checkin_level": 4,
       "penalty_paid": 0.411788,
@@ -293,7 +314,7 @@
       "unsettled": []
     },
     "D": {
-      "ai_cost": 0.623452,
+      "ai_cost": 0.6325,
       "cash": 498.971407,
       "checkin_level": 4,
       "penalty_paid": 0.08575,
@@ -305,11 +326,24 @@
       "unsettled": []
     },
     "E": {
-      "ai_cost": 0.69743,
-      "cash": 44.834146,
+      "ai_cost": 0.71323,
+      "cash": 4.874146,
       "checkin_level": 1,
       "penalty_paid": 0.894243,
-      "pending_orders": [],
+      "pending_orders": [
+        {
+          "client_id": "E-8508d9f4172e",
+          "confidence": 5,
+          "limit_price": 740.0,
+          "order_id": "497108fc-7e73-4e8d-b28b-62037824405c",
+          "penalty_pct": 0.0005,
+          "qty": 0.054,
+          "reserved_cash": 39.96,
+          "side": "buy",
+          "submitted": "2026-12-03T10:47:39.958359-05:00",
+          "symbol": "IVV"
+        }
+      ],
       "positions": {
         "QQQ": {
           "cost_basis": 271.07331,
@@ -323,7 +357,7 @@
         }
       },
       "realized_pnl": -23.414832,
-      "reserved": 0.0,
+      "reserved": 39.96,
       "trades": 10,
       "unsettled": []
     }

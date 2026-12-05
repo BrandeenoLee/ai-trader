@@ -239,12 +239,21 @@
       "E": 450.7306,
       "SPY": 474.2886,
       "date": "2026-12-03"
+    },
+    {
+      "A": 442.5602,
+      "B": 497.044,
+      "C": 495.5881,
+      "D": 498.3389,
+      "E": 443.5661,
+      "SPY": 469.5493,
+      "date": "2026-12-04"
     }
   ],
   "started": "2026-10-08",
   "strategies": {
     "A": {
-      "ai_cost": 0.631178,
+      "ai_cost": 0.67907,
       "cash": 66.217751,
       "checkin_level": 1,
       "penalty_paid": 4.158383,
@@ -272,39 +281,26 @@
       "unsettled": []
     },
     "B": {
-      "ai_cost": 0.61435,
+      "ai_cost": 0.656894,
       "cash": 425.467904,
-      "checkin_level": 2,
-      "penalty_paid": 5.289278,
-      "pending_orders": [
-        {
-          "client_id": "B-cc52cda69aeb",
-          "confidence": 3,
-          "limit_price": 161.3,
-          "order_id": "11c23142-6fe4-4207-a036-00a324ac7b01",
-          "penalty_pct": 0.007428,
-          "qty": 0.4501,
-          "side": "sell",
-          "submitted": "2026-12-03T10:47:39.958359-05:00",
-          "symbol": "XOM"
-        }
-      ],
-      "positions": {
-        "XOM": {
-          "cost_basis": 76.260575,
-          "qty": 0.4501,
-          "reserved_qty": 0.4501
-        }
-      },
-      "realized_pnl": 1.728479,
+      "checkin_level": 3,
+      "penalty_paid": 5.829522,
+      "pending_orders": [],
+      "positions": {},
+      "realized_pnl": -2.341581,
       "reserved": 0.0,
-      "trades": 7,
-      "unsettled": []
+      "trades": 8,
+      "unsettled": [
+        {
+          "amount": 72.190515,
+          "settles": "2026-12-07"
+        }
+      ]
     },
     "C": {
-      "ai_cost": 0.72935,
+      "ai_cost": 0.775318,
       "cash": 496.317413,
-      "checkin_level": 4,
+      "checkin_level": 5,
       "penalty_paid": 0.411788,
       "pending_orders": [],
       "positions": {},
@@ -314,9 +310,9 @@
       "unsettled": []
     },
     "D": {
-      "ai_cost": 0.6325,
+      "ai_cost": 0.674788,
       "cash": 498.971407,
-      "checkin_level": 4,
+      "checkin_level": 5,
       "penalty_paid": 0.08575,
       "pending_orders": [],
       "positions": {},
@@ -326,25 +322,17 @@
       "unsettled": []
     },
     "E": {
-      "ai_cost": 0.71323,
-      "cash": 4.874146,
-      "checkin_level": 1,
-      "penalty_paid": 0.894243,
-      "pending_orders": [
-        {
-          "client_id": "E-8508d9f4172e",
-          "confidence": 5,
-          "limit_price": 740.0,
-          "order_id": "497108fc-7e73-4e8d-b28b-62037824405c",
-          "penalty_pct": 0.0005,
-          "qty": 0.054,
-          "reserved_cash": 39.96,
-          "side": "buy",
-          "submitted": "2026-12-03T10:47:39.958359-05:00",
-          "symbol": "IVV"
-        }
-      ],
+      "ai_cost": 0.750954,
+      "cash": 4.903114,
+      "checkin_level": 2,
+      "penalty_paid": 0.914199,
+      "pending_orders": [],
       "positions": {
+        "IVV": {
+          "cost_basis": 39.931032,
+          "qty": 0.054,
+          "reserved_qty": 0.0
+        },
         "QQQ": {
           "cost_basis": 271.07331,
           "qty": 0.3762,
@@ -357,8 +345,8 @@
         }
       },
       "realized_pnl": -23.414832,
-      "reserved": 39.96,
-      "trades": 10,
+      "reserved": 0.0,
+      "trades": 11,
       "unsettled": []
     }
   }

@@ -248,14 +248,23 @@
       "E": 443.5661,
       "SPY": 469.5493,
       "date": "2026-12-04"
+    },
+    {
+      "A": 436.2851,
+      "B": 497.0015,
+      "C": 495.5421,
+      "D": 498.2966,
+      "E": 432.4517,
+      "SPY": 455.1316,
+      "date": "2026-12-12"
     }
   ],
   "started": "2026-10-08",
   "strategies": {
     "A": {
-      "ai_cost": 0.67907,
+      "ai_cost": 0.722346,
       "cash": 66.217751,
-      "checkin_level": 1,
+      "checkin_level": 2,
       "penalty_paid": 4.158383,
       "pending_orders": [],
       "positions": {
@@ -281,24 +290,19 @@
       "unsettled": []
     },
     "B": {
-      "ai_cost": 0.656894,
-      "cash": 425.467904,
-      "checkin_level": 3,
+      "ai_cost": 0.694526,
+      "cash": 497.658419,
+      "checkin_level": 4,
       "penalty_paid": 5.829522,
       "pending_orders": [],
       "positions": {},
       "realized_pnl": -2.341581,
       "reserved": 0.0,
       "trades": 8,
-      "unsettled": [
-        {
-          "amount": 72.190515,
-          "settles": "2026-12-07"
-        }
-      ]
+      "unsettled": []
     },
     "C": {
-      "ai_cost": 0.775318,
+      "ai_cost": 0.816146,
       "cash": 496.317413,
       "checkin_level": 5,
       "penalty_paid": 0.411788,
@@ -310,7 +314,7 @@
       "unsettled": []
     },
     "D": {
-      "ai_cost": 0.674788,
+      "ai_cost": 0.715504,
       "cash": 498.971407,
       "checkin_level": 5,
       "penalty_paid": 0.08575,
@@ -322,9 +326,9 @@
       "unsettled": []
     },
     "E": {
-      "ai_cost": 0.750954,
+      "ai_cost": 0.790102,
       "cash": 4.903114,
-      "checkin_level": 2,
+      "checkin_level": 3,
       "penalty_paid": 0.914199,
       "pending_orders": [],
       "positions": {

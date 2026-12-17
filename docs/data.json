@@ -3,7 +3,7 @@
   "A": {
    "name": "Momentum",
    "level": 2,
-   "ai_cost": 0.7223,
+   "ai_cost": 0.7369,
    "positions": {
     "KO": {
      "cost_basis": 129.856461,
@@ -21,13 +21,13 @@
      "reserved_qty": 0.0
     }
    },
-   "cash": 66.22,
+   "cash": 21.22,
    "penalty_paid": 4.1584
   },
   "B": {
    "name": "Mean reversion",
    "level": 4,
-   "ai_cost": 0.6945,
+   "ai_cost": 0.7048,
    "positions": {},
    "cash": 497.66,
    "penalty_paid": 5.8295
@@ -35,7 +35,7 @@
   "C": {
    "name": "Catalyst reader",
    "level": 5,
-   "ai_cost": 0.8161,
+   "ai_cost": 0.8304,
    "positions": {},
    "cash": 496.32,
    "penalty_paid": 0.4118
@@ -43,7 +43,7 @@
   "D": {
    "name": "Small-cap explorer",
    "level": 5,
-   "ai_cost": 0.7155,
+   "ai_cost": 0.7249,
    "positions": {},
    "cash": 498.97,
    "penalty_paid": 0.0858
@@ -51,7 +51,7 @@
   "E": {
    "name": "Claude's pick",
    "level": 3,
-   "ai_cost": 0.7901,
+   "ai_cost": 0.7996,
    "positions": {
     "IVV": {
      "cost_basis": 39.931032,
@@ -320,13 +320,22 @@
    "date": "2026-12-04"
   },
   {
-   "date": "2026-12-12",
    "A": 436.2851,
    "B": 497.0015,
    "C": 495.5421,
    "D": 498.2966,
    "E": 432.4517,
-   "SPY": 455.1316
+   "SPY": 455.1316,
+   "date": "2026-12-12"
+  },
+  {
+   "date": "2026-12-17",
+   "A": 430.7887,
+   "B": 496.9536,
+   "C": 495.487,
+   "D": 498.2465,
+   "E": 444.2201,
+   "SPY": 462.5533
   }
  ],
  "weekly": [
@@ -4492,6 +4501,81 @@
    "self_assessment": "No trades; lost 2.51% vs SPY's 3.07%; still 4.5 points behind since the start; holding the ETF core, no changes needed.",
    "confidence_beat_spy": 4,
    "cost": 0.03915
+  },
+  {
+   "ts": "2026-12-17T18:18:45+00:00",
+   "kind": "decision",
+   "strategy": "A",
+   "slot": "slot 1, check-in level 2/day",
+   "summary": "No stops are near (KO -3.3%, XLV -3.7%, V +4.7%), so I'm holding all three. I'm adding a small DIS position as the first name down the list that passes every rule.",
+   "orders": [
+    {
+     "action": "buy",
+     "symbol": "DIS",
+     "amount_usd": 45,
+     "limit_price": 127.0,
+     "confidence": 3,
+     "reasoning": "Top 60d name (+22%) that passes the rules: positive 20d, 6.2% above its 50d, not extended, no spike, no overlap with KO, V or XLV. Small size, keeps about $21 cash.",
+     "result": "placed buy 0.3543 @ 127.0"
+    }
+   ],
+   "cost": 0.01456,
+   "usage": {
+    "input_tokens": 3765,
+    "output_tokens": 703
+   }
+  },
+  {
+   "ts": "2026-12-17T18:18:47+00:00",
+   "kind": "decision",
+   "strategy": "B",
+   "slot": "slot 1, check-in level 4/day",
+   "summary": "Gate closed: I can't confirm SPY is above its 50d MA, and the reopen exception needs 2 up closes in a row, which I don't have. Today's +3.0% is one intraday jump. Energy and PFE dips look like sector news, so I'm staying in cash.",
+   "orders": [],
+   "cost": 0.01032,
+   "usage": {
+    "input_tokens": 3454,
+    "output_tokens": 341
+   }
+  },
+  {
+   "ts": "2026-12-17T18:18:52+00:00",
+   "kind": "decision",
+   "strategy": "C",
+   "slot": "slot 1, check-in level 5/day",
+   "summary": "Hold, a logged choice: SPY is +3.0% on a broad rally. The best setup is the NVDA/AMD export-control easing (+11.5%/+10%), but it has already moved more than the news justifies over 12 months. Nothing is a clear stock-specific underreaction: CRM +0.9% on a price-target tweak is noise, and LLY -0.4% on a $65M upfront payment is immaterial. Watchlist: add CRM again (2026-12-24), since it is -33% over 60 days and a green close that beats SPY would be a setup. Add INTC (2026-12-24) to see whether the +7.7% holds.",
+   "orders": [],
+   "cost": 0.01424,
+   "usage": {
+    "input_tokens": 4659,
+    "output_tokens": 492
+   }
+  },
+  {
+   "ts": "2026-12-17T18:18:54+00:00",
+   "kind": "decision",
+   "strategy": "D",
+   "slot": "slot 1, check-in level 5/day",
+   "summary": "Hold. Tier 2: none (MRNX +42%, XPON +43.5% and MEI +43% are all over the 40% cap). Tier 3: none (no mover is in the 15\u201335% range). Tier 1: the 3\u201315% band is empty. VBIO fails the volume screen at $0.81M. Everything else is a warrant or fails the spread, volume or move screens.",
+   "orders": [],
+   "cost": 0.00944,
+   "usage": {
+    "input_tokens": 3741,
+    "output_tokens": 196
+   }
+  },
+  {
+   "ts": "2026-12-17T18:18:56+00:00",
+   "kind": "decision",
+   "strategy": "E",
+   "slot": "slot 1, check-in level 3/day",
+   "summary": "Portfolio is near target (QQQ 56%, S&P ETFs 43%, cash about 1%), and cash is far below the 8% sweep threshold, so I'm holding after the +3% day.",
+   "orders": [],
+   "cost": 0.00946,
+   "usage": {
+    "input_tokens": 4047,
+    "output_tokens": 137
+   }
   }
  ],
  "spend": {
@@ -4519,14 +4603,14 @@
   },
   "2026-12": {
    "by_strategy": {
-    "A": 0.102892,
-    "B": 0.09095,
-    "C": 0.101856,
-    "D": 0.092052,
-    "E": 0.092672
+    "A": 0.117452,
+    "B": 0.101268,
+    "C": 0.116094,
+    "D": 0.101494,
+    "E": 0.102136
    },
-   "calls": 15,
-   "total": 0.480422
+   "calls": 20,
+   "total": 0.538444
   }
  },
  "budget": {

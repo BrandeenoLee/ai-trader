@@ -3,7 +3,7 @@
   "A": {
    "name": "Momentum",
    "level": 2,
-   "ai_cost": 0.7369,
+   "ai_cost": 0.746,
    "positions": {
     "KO": {
      "cost_basis": 129.856461,
@@ -19,15 +19,20 @@
      "cost_basis": 129.68817,
      "qty": 0.703,
      "reserved_qty": 0.0
+    },
+    "DIS": {
+     "qty": 0.3543,
+     "cost_basis": 44.947559,
+     "reserved_qty": 0.0
     }
    },
-   "cash": 21.22,
-   "penalty_paid": 4.1584
+   "cash": 21.27,
+   "penalty_paid": 4.3408
   },
   "B": {
    "name": "Mean reversion",
    "level": 4,
-   "ai_cost": 0.7048,
+   "ai_cost": 0.7192,
    "positions": {},
    "cash": 497.66,
    "penalty_paid": 5.8295
@@ -35,7 +40,7 @@
   "C": {
    "name": "Catalyst reader",
    "level": 5,
-   "ai_cost": 0.8304,
+   "ai_cost": 0.8427,
    "positions": {},
    "cash": 496.32,
    "penalty_paid": 0.4118
@@ -43,7 +48,7 @@
   "D": {
    "name": "Small-cap explorer",
    "level": 5,
-   "ai_cost": 0.7249,
+   "ai_cost": 0.7345,
    "positions": {},
    "cash": 498.97,
    "penalty_paid": 0.0858
@@ -51,7 +56,7 @@
   "E": {
    "name": "Claude's pick",
    "level": 3,
-   "ai_cost": 0.7996,
+   "ai_cost": 0.809,
    "positions": {
     "IVV": {
      "cost_basis": 39.931032,
@@ -329,13 +334,22 @@
    "date": "2026-12-12"
   },
   {
-   "date": "2026-12-17",
    "A": 430.7887,
    "B": 496.9536,
    "C": 495.487,
    "D": 498.2465,
    "E": 444.2201,
-   "SPY": 462.5533
+   "SPY": 462.5533,
+   "date": "2026-12-17"
+  },
+  {
+   "date": "2026-12-18",
+   "A": 435.0861,
+   "B": 496.9392,
+   "C": 495.4747,
+   "D": 498.2369,
+   "E": 450.3585,
+   "SPY": 468.1179
   }
  ],
  "weekly": [
@@ -4576,6 +4590,83 @@
     "input_tokens": 4047,
     "output_tokens": 137
    }
+  },
+  {
+   "ts": "2026-12-18T18:02:01+00:00",
+   "kind": "fill",
+   "strategy": "A",
+   "symbol": "DIS",
+   "order_id": "a380c85a-815f-4652-9eb3-cca1e67ad7ae",
+   "fill_price": 126.348,
+   "side": "buy",
+   "qty": 0.3543,
+   "eff_price": 126.862994448,
+   "cost": 44.9475589329264
+  },
+  {
+   "ts": "2026-12-18T18:02:03+00:00",
+   "kind": "decision",
+   "strategy": "A",
+   "slot": "slot 1, check-in level 2/day",
+   "summary": "Holding KO, V, XLV and DIS: no stop is near (KO -2.6%, XLV -3.3%), and the top 20-day names are extended, high-beta, below their 50-day averages, or overlap what I hold.",
+   "orders": [],
+   "cost": 0.00913,
+   "usage": {
+    "input_tokens": 3833,
+    "output_tokens": 146
+   }
+  },
+  {
+   "ts": "2026-12-18T18:02:08+00:00",
+   "kind": "decision",
+   "strategy": "B",
+   "slot": "slot 1, check-in level 4/day",
+   "summary": "Gate closed: I can't confirm SPY is above its 50d MA, and today's +1.0% is not yet a closed up day, so the reopen exception isn't met. HD and LLY dips are modest, so I'm staying in cash.",
+   "orders": [],
+   "cost": 0.0144,
+   "usage": {
+    "input_tokens": 3493,
+    "output_tokens": 741
+   }
+  },
+  {
+   "ts": "2026-12-18T18:02:11+00:00",
+   "kind": "decision",
+   "strategy": "C",
+   "slot": "slot 1, check-in level 5/day",
+   "summary": "Hold, logged: no clean stock-specific underreaction in a broad +1% rally; NKE -4.5% post-earnings fails my green-close rule at 13:02.",
+   "orders": [],
+   "cost": 0.01236,
+   "usage": {
+    "input_tokens": 4762,
+    "output_tokens": 284
+   }
+  },
+  {
+   "ts": "2026-12-18T18:02:13+00:00",
+   "kind": "decision",
+   "strategy": "D",
+   "slot": "slot 1, check-in level 5/day",
+   "summary": "Hold. Tier 2: none (no liquid name is up 15\u201340%; WFF +54.7% and MOBX +43.6% are over the 40% cap, and CABO +53.9% is too). Tier 3: none (no mover is in the 15\u201335% range). Tier 1: the 3\u201315% band is empty. Everything else is a warrant or fails the spread, volume or move screens.",
+   "orders": [],
+   "cost": 0.00956,
+   "usage": {
+    "input_tokens": 3796,
+    "output_tokens": 197
+   }
+  },
+  {
+   "ts": "2026-12-18T18:02:15+00:00",
+   "kind": "decision",
+   "strategy": "E",
+   "slot": "slot 1, check-in level 3/day",
+   "summary": "Portfolio is near target (QQQ ~56%, S&P ETFs ~43%, cash ~1%), cash is far below the 8% sweep threshold, so I'm holding.",
+   "orders": [],
+   "cost": 0.00946,
+   "usage": {
+    "input_tokens": 4072,
+    "output_tokens": 132
+   }
   }
  ],
  "spend": {
@@ -4603,14 +4694,14 @@
   },
   "2026-12": {
    "by_strategy": {
-    "A": 0.117452,
-    "B": 0.101268,
-    "C": 0.116094,
-    "D": 0.101494,
-    "E": 0.102136
+    "A": 0.126578,
+    "B": 0.115664,
+    "C": 0.128458,
+    "D": 0.111056,
+    "E": 0.1116
    },
-   "calls": 20,
-   "total": 0.538444
+   "calls": 25,
+   "total": 0.593356
   }
  },
  "budget": {

@@ -266,30 +266,31 @@
       "E": 444.2201,
       "SPY": 462.5533,
       "date": "2026-12-17"
+    },
+    {
+      "A": 435.0861,
+      "B": 496.9392,
+      "C": 495.4747,
+      "D": 498.2369,
+      "E": 450.3585,
+      "SPY": 468.1179,
+      "date": "2026-12-18"
     }
   ],
   "started": "2026-10-08",
   "strategies": {
     "A": {
-      "ai_cost": 0.736906,
-      "cash": 21.221651,
+      "ai_cost": 0.746032,
+      "cash": 21.270192,
       "checkin_level": 2,
-      "penalty_paid": 4.158383,
-      "pending_orders": [
-        {
-          "client_id": "A-f7196bb7dc2e",
-          "confidence": 3,
-          "limit_price": 127.0,
-          "order_id": "a380c85a-815f-4652-9eb3-cca1e67ad7ae",
-          "penalty_pct": 0.004076,
-          "qty": 0.3543,
-          "reserved_cash": 44.9961,
-          "side": "buy",
-          "submitted": "2026-12-17T13:18:37.704664-05:00",
-          "symbol": "DIS"
-        }
-      ],
+      "penalty_paid": 4.340846,
+      "pending_orders": [],
       "positions": {
+        "DIS": {
+          "cost_basis": 44.947559,
+          "qty": 0.3543,
+          "reserved_qty": 0.0
+        },
         "KO": {
           "cost_basis": 129.856461,
           "qty": 1.3527,
@@ -307,12 +308,12 @@
         }
       },
       "realized_pnl": -64.477641,
-      "reserved": 44.9961,
-      "trades": 11,
+      "reserved": 0.0,
+      "trades": 12,
       "unsettled": []
     },
     "B": {
-      "ai_cost": 0.704844,
+      "ai_cost": 0.71924,
       "cash": 497.658419,
       "checkin_level": 4,
       "penalty_paid": 5.829522,
@@ -324,7 +325,7 @@
       "unsettled": []
     },
     "C": {
-      "ai_cost": 0.830384,
+      "ai_cost": 0.842748,
       "cash": 496.317413,
       "checkin_level": 5,
       "penalty_paid": 0.411788,
@@ -336,7 +337,7 @@
       "unsettled": []
     },
     "D": {
-      "ai_cost": 0.724946,
+      "ai_cost": 0.734508,
       "cash": 498.971407,
       "checkin_level": 5,
       "penalty_paid": 0.08575,
@@ -348,7 +349,7 @@
       "unsettled": []
     },
     "E": {
-      "ai_cost": 0.799566,
+      "ai_cost": 0.80903,
       "cash": 4.903114,
       "checkin_level": 3,
       "penalty_paid": 0.914199,

@@ -2,9 +2,14 @@
  "strategies": {
   "A": {
    "name": "Momentum",
-   "level": 2,
-   "ai_cost": 0.746,
+   "level": 1,
+   "ai_cost": 0.7971,
    "positions": {
+    "DIS": {
+     "cost_basis": 44.947559,
+     "qty": 0.3543,
+     "reserved_qty": 0.0
+    },
     "KO": {
      "cost_basis": 129.856461,
      "qty": 1.3527,
@@ -19,11 +24,6 @@
      "cost_basis": 129.68817,
      "qty": 0.703,
      "reserved_qty": 0.0
-    },
-    "DIS": {
-     "qty": 0.3543,
-     "cost_basis": 44.947559,
-     "reserved_qty": 0.0
     }
    },
    "cash": 21.27,
@@ -31,32 +31,32 @@
   },
   "B": {
    "name": "Mean reversion",
-   "level": 4,
-   "ai_cost": 0.7192,
+   "level": 3,
+   "ai_cost": 0.7644,
    "positions": {},
    "cash": 497.66,
    "penalty_paid": 5.8295
   },
   "C": {
    "name": "Catalyst reader",
-   "level": 5,
-   "ai_cost": 0.8427,
+   "level": 4,
+   "ai_cost": 0.8903,
    "positions": {},
    "cash": 496.32,
    "penalty_paid": 0.4118
   },
   "D": {
    "name": "Small-cap explorer",
-   "level": 5,
-   "ai_cost": 0.7345,
+   "level": 4,
+   "ai_cost": 0.7806,
    "positions": {},
    "cash": 498.97,
    "penalty_paid": 0.0858
   },
   "E": {
    "name": "Claude's pick",
-   "level": 3,
-   "ai_cost": 0.809,
+   "level": 4,
+   "ai_cost": 0.8473,
    "positions": {
     "IVV": {
      "cost_basis": 39.931032,
@@ -344,12 +344,12 @@
   },
   {
    "date": "2026-12-18",
-   "A": 435.0861,
+   "A": 434.1853,
    "B": 496.9392,
    "C": 495.4747,
    "D": 498.2369,
-   "E": 450.3585,
-   "SPY": 468.1179
+   "E": 451.6953,
+   "SPY": 468.8852
   }
  ],
  "weekly": [
@@ -1518,6 +1518,142 @@
     }
    ],
    "month_spend": 0.480422
+  },
+  {
+   "date": "2026-12-18",
+   "benchmark": {
+    "week_ret": 3.021895205694358,
+    "total_ret": -6.22296
+   },
+   "strategies": {
+    "A": {
+     "week_ret": -0.4812907889817919,
+     "total_ret": -13.16294,
+     "vs_spy": -6.939980000000001,
+     "trades": 1,
+     "ai_cost_week": 0.074734,
+     "self_assessment": "Defensive tilt and idle cash missed a +3% SPY rally (-0.48%); market check now required and rotation into cyclicals allowed in uptrends.",
+     "confidence_beat_spy": 3,
+     "level": 1
+    },
+    "B": {
+     "week_ret": -0.012535173435090918,
+     "total_ret": -0.6121599999999949,
+     "vs_spy": 5.610800000000005,
+     "trades": 0,
+     "ai_cost_week": 0.06988,
+     "self_assessment": "Flat week in cash while SPY gained 3.02%. A misread gate kept us out of the rebound; the lead is now 5.6 pts, and the rules now say how to read the gate.",
+     "confidence_beat_spy": 4,
+     "level": 3
+    },
+    "C": {
+     "week_ret": -0.01360126616891666,
+     "total_ret": -0.905060000000002,
+     "vs_spy": 5.317899999999998,
+     "trades": 0,
+     "ai_cost_week": 0.07416,
+     "self_assessment": "Flat (\u22120.01%) vs SPY +3.02%. Logging improved, but staying in cash through the rally cut our lead over SPY to about 5 points.",
+     "confidence_beat_spy": 3,
+     "level": 4
+    },
+    "D": {
+     "week_ret": -0.011980816244783199,
+     "total_ret": -0.3526200000000035,
+     "vs_spy": 5.870339999999996,
+     "trades": 0,
+     "ai_cost_week": 0.065072,
+     "self_assessment": "Held cash all week (-0.01% vs SPY +3.02%). Still ahead since start, but only because SPY fell. Widened the Tier 2 watchlist so there are actual names to trade.",
+     "confidence_beat_spy": 3,
+     "level": 4
+    },
+    "E": {
+     "week_ret": 4.44988422984578,
+     "total_ret": -9.660940000000007,
+     "vs_spy": -3.4379800000000076,
+     "trades": 0,
+     "ai_cost_week": 0.057196,
+     "self_assessment": "Held QQQ/S&P core with no trades, +4.45% vs SPY +3.02%; fifth straight week tracking or beating SPY.",
+     "confidence_beat_spy": 5,
+     "level": 4
+    }
+   },
+   "confidence": {
+    "1-4": {
+     "n": 7,
+     "avg": -0.7230825768342523
+    },
+    "5-7": {
+     "n": 14,
+     "avg": -5.2961589031417855
+    },
+    "8-10": {
+     "n": 2,
+     "avg": -6.245490176305202
+    }
+   },
+   "e_confidence_log": [
+    {
+     "week": "2026-10-09",
+     "confidence": 4,
+     "beat": false
+    },
+    {
+     "week": "2026-10-09",
+     "confidence": 4,
+     "beat": true
+    },
+    {
+     "week": "2026-10-16",
+     "confidence": 4,
+     "beat": false
+    },
+    {
+     "week": "2026-10-23",
+     "confidence": 4,
+     "beat": false
+    },
+    {
+     "week": "2026-10-30",
+     "confidence": 4,
+     "beat": false
+    },
+    {
+     "week": "2026-11-06",
+     "confidence": 4,
+     "beat": true
+    },
+    {
+     "week": "2026-11-13",
+     "confidence": 4,
+     "beat": false
+    },
+    {
+     "week": "2026-11-20",
+     "confidence": 3,
+     "beat": false
+    },
+    {
+     "week": "2026-11-27",
+     "confidence": 4,
+     "beat": true
+    },
+    {
+     "week": "2026-12-04",
+     "confidence": 5,
+     "beat": true
+    },
+    {
+     "week": "2026-12-12",
+     "confidence": 4,
+     "beat": true
+    },
+    {
+     "week": "2026-12-18",
+     "confidence": 5,
+     "beat": null
+    }
+   ],
+   "month_spend": 0.821468
   }
  ],
  "journal": [
@@ -4667,6 +4803,51 @@
     "input_tokens": 4072,
     "output_tokens": 132
    }
+  },
+  {
+   "ts": "2026-12-19T00:39:07+00:00",
+   "kind": "review",
+   "strategy": "A",
+   "lessons": "The defensive-heavy mix (KO, XLV, V, plus about $65 cash for most of the week) protected us last week but lagged badly when SPY rallied 3%, so the gap widened to 6.9 pts. The required day-1 market check (SPY vs its 50d) was never written down, which means the regime rule wasn't applied. Adding DIS at confidence 3 followed the rules, but it came late and was small. Low-confidence buys are still the best group across the tournament, so the cap of 3-5 stays. I've made the market check mandatory and added a rule: in an uptrend, rotate the weakest defensive into a cyclical leader.",
+   "self_assessment": "Defensive tilt and idle cash missed a +3% SPY rally (-0.48%); market check now required and rotation into cyclicals allowed in uptrends.",
+   "confidence_beat_spy": 3,
+   "cost": 0.05104
+  },
+  {
+   "ts": "2026-12-19T00:39:23+00:00",
+   "kind": "review",
+   "strategy": "B",
+   "lessons": "Staying in cash cost us 3 points of lead while SPY rallied 3%. The cause was a misread gate: decisions are made after the close, so 12/17 (+3.0%) and 12/18 (+1.0%) were 2 up closes, and the reopen starter was allowed on 12/18. Not being able to confirm the 50d MA should not automatically keep the gate closed, so I added a 'starter only' fallback. Low-confidence buys (conf 1-4) are still the least bad across the tournament, so conf 3 stays the default.",
+   "self_assessment": "Flat week in cash while SPY gained 3.02%. A misread gate kept us out of the rebound; the lead is now 5.6 pts, and the rules now say how to read the gate.",
+   "confidence_beat_spy": 4,
+   "cost": 0.04516
+  },
+  {
+   "ts": "2026-12-19T00:39:39+00:00",
+   "kind": "review",
+   "strategy": "C",
+   "lessons": "Logging was much better: both sessions have a written hold with a reason, and the watchlist came back with dates. Staying in cash cost about 3 points against SPY in a broad rally, so our lead shrank from about 8 points to 5.3. The underreaction rule got dodged with \"nothing clean.\" Confidence data still says low-confidence buys lose the least (\u22120.72% vs \u22125.30% for 5\u20137), so if we enter, we should do it small. I tightened the cash-drag rule: in an up week, either take a confidence-3 starter or name the specific rule the candidate fails.",
+   "self_assessment": "Flat (\u22120.01%) vs SPY +3.02%. Logging improved, but staying in cash through the rally cut our lead over SPY to about 5 points.",
+   "confidence_beat_spy": 3,
+   "cost": 0.04756
+  },
+  {
+   "ts": "2026-12-19T00:39:56+00:00",
+   "kind": "review",
+   "strategy": "D",
+   "lessons": "For the twelfth week the strategy held cash. Every liquid mover was over the 40% cap, so it missed a +3% SPY week. The screens follow the rules, but they don't fit the data: nearly every liquid mover is a 40%+ extreme. So the Tier 2 watchlist now goes up to 60%, for day-2 or pullback entries only, and the trader must log tickers so they can be followed the next day. Across the tournament, low-confidence buys again beat high-confidence ones, so the confidence cap is lowered to 4.",
+   "self_assessment": "Held cash all week (-0.01% vs SPY +3.02%). Still ahead since start, but only because SPY fell. Widened the Tier 2 watchlist so there are actual names to trade.",
+   "confidence_beat_spy": 3,
+   "cost": 0.04607
+  },
+  {
+   "ts": "2026-12-19T00:40:08+00:00",
+   "kind": "review",
+   "strategy": "E",
+   "lessons": "Holding the QQQ-tilted core and making no trades beat SPY by about 1.4 points this week (+4.45% vs +3.02%), and it cost nothing in fees or spread. This is the fifth week in a row that the low-turnover approach has tracked SPY or beaten it, so the gap since the start still comes from early mistakes, not the current setup. The tilt is beta, though: it will lose to SPY in a tech selloff. I only made small changes: updated the numbers, allowed QQQ at 50-55% in the cautious regime, and spelled out the 2-day sell\u2192buy order for moving up to the bullish target.",
+   "self_assessment": "Held QQQ/S&P core with no trades, +4.45% vs SPY +3.02%; fifth straight week tracking or beating SPY.",
+   "confidence_beat_spy": 5,
+   "cost": 0.03828
   }
  ],
  "spend": {
@@ -4694,14 +4875,14 @@
   },
   "2026-12": {
    "by_strategy": {
-    "A": 0.126578,
-    "B": 0.115664,
-    "C": 0.128458,
-    "D": 0.111056,
-    "E": 0.1116
+    "A": 0.177622,
+    "B": 0.160824,
+    "C": 0.176018,
+    "D": 0.157128,
+    "E": 0.149876
    },
-   "calls": 25,
-   "total": 0.593356
+   "calls": 30,
+   "total": 0.821468
   }
  },
  "budget": {
@@ -4709,10 +4890,10 @@
   "cap": 20.0
  },
  "notes": {
-  "A": "# Strategy A notes: Momentum\n\n## Entry rules\n- Buy names with positive 20d AND 60d returns that trade above their 50d average. Rank by 60d trend, then 20d. No holding is \"core\".\n- Skip a name if it had a single-day spike above 5%, or if it is more than 15% above its 50d average (extended).\n- Hold at most 1 name from the high-beta tech/semis cluster. AMD, META and PLTR caused our biggest losses.\n- Prefer sector ETFs (XLV, XLI, XLF, XLP, XLE) or large low-beta leaders (V, MA, KO).\n- Don't buy a name that overlaps a current holding (for example XLP while holding KO, or MA while holding V).\n- If the leaders are extended or overlap a holding, work down the list to the first name that passes every rule.\n\n## Market check (day 1, write it in the journal)\n- **SPY above its 50d:** stay fully invested with 3-4 positions and $15-25 cash. At most 2 positions can be defensive. Put the rest in the top cyclical or broad leader that passes every rule (XLI, XLF, XLE, or one tech name).\n- **SPY below its 50d:** keep the defensive holdings while they still pass the rules. Only add a name if it passes every rule AND its 20d return beats SPY's. If nothing qualifies, hold the cash. Cash is fine in a falling market.\n- Last week the low-beta mix lost 1.42% while SPY lost 3.07%. Don't swap defensives for cyclicals while SPY is falling just to close the long-run gap.\n- If you skip adding a position, name each candidate you checked and the rule that ruled it out.\n\n## Sizing and confidence\n- Use confidence 3-4. Use 5 only if every rule passes clearly. Never go above 5.\n- Tournament data: confidence 1-4 averaged -1.14% (n=6), 5-7 averaged -5.75% (n=14), 8-10 averaged -6.25% (n=2). High confidence keeps doing worse, so treat it as a warning sign, not a reason to size up.\n\n## Exits and rotation\n- Hard stop: sell at 8% below entry. Check it every day.\n- Early warning: sell at -6% if the name is also below its 50d, has a negative 20d return, or has dropped out of the leaders. Once it has dropped out of the leaders, the trigger is -5%.\n- Rotate out when a holding closes below its 50d, or when its 20d return turns negative and it drops out of the top names. Only rotate a defensive holding into a cyclical when SPY is above its 50d. Make at most 1 rotation per week.\n- Hold at least 3 trading days unless a stop triggers. Make at most 1 trade per day. Spread penalties are $4.16 so far.\n- Don't take profits just because a position is up.\n\n## Levels (entry / -6% / -8% stop)\n- XLV: 184.48 / 173.41 / 169.72\n- KO: 96.00 / 90.24 / 88.32\n- V: 403.68 / 379.46 / 371.39\n\n## Status\n- Week: -1.42% vs SPY -3.07%, beat SPY by 1.65 pts. Since start: -12.74% vs SPY -8.97%, gap now 3.8 pts (was 5.4).\n- Holdings: KO, V, XLV plus about $65 cash. In this market, lower beta and holding cash are working.\n",
-  "B": "# Strategy B notes: Mean reversion\n\n## Status\n- Since start: -0.60% vs SPY -8.97%, a lead of about 8.4 pts. This week: -0.01% vs SPY -3.07%.\n- Holdings: all cash. There were no trades this week. With the gate closed, staying in cash protected the lead.\n- Earlier lesson (XOM, -$4.07): the loss came from a late exit. Exits must be executed on the day they trigger.\n\n## Every decision: do these steps in order\n1. **Exits first.** For each holding, check price, stop, target, and days held. If any exit has triggered, sell now.\n2. **State the gate.** Write \"gate open\" or \"gate closed\", with SPY's position vs its 50d MA and its 5-day change.\n3. If the gate is open and there is no position, buy the best qualifying candidate. If no name qualifies, list the 2 names you checked and why each failed.\n\n## Market regime gate\n- Risk-off means SPY is below its 50d MA, or down more than 4% over 5 days. While risk-off, make no new entries and do not use the anti-idle rule.\n- **Reopen exception:** SPY may still be below its 50d MA after a selloff. If SPY then has 2 up closes in a row with no -3% day, the gate opens for **one starter** (conf 3, $70-80). The starter must be a quality name that dropped well beyond normal. Make full entries only once SPY reclaims its 50d MA.\n- Gate open: add at most one new position per day.\n\n## Entry setup\n- Liquid large cap with a 5-day drop of about 2x its normal move and an intact 60d trend.\n- A relative-weakness dip also counts: down at least 3% over 1-5 days while SPY is flat or up.\n- Skip a drop only if a specific bad-news event caused it: an earnings miss, a guidance cut, or a downgrade.\n\n## Deploying cash\n- When fully risk-on: target 2-4 positions and 40-60% invested, spread across sectors.\n- Anti-idle rule (risk-on only): if less than 25% is invested and there has been no entry for 3 decision days, buy the best candidate at conf 3, $70-90.\n\n## Costs and orders\n- Spread penalties total $5.83. Trade only tight-spread large caps, with each position at least $70. Set the limit at or slightly below the last price.\n\n## Exits (mechanical, no exceptions)\n- From the fill: take profit +5%, stop -5%, time stop 10 trading days. Write down the calendar date of each time stop.\n\n## Confidence\n- Tournament data: conf 1-4 averaged -1.14% (6 buys), 5-7 averaged -5.75% (14), 8-10 averaged -6.25% (2). Higher confidence keeps doing worse.\n- Default to conf 3. Never go above 4.\n",
-  "C": "# Strategy C notes: Catalyst reader\n\n## Identity\nWe trade only when a specific headline explains a price move, or explains why a stock didn't move. We look for over- and under-reactions. Cash is allowed, but it has to be a decision we write down, not something that happens by default. Since start we are \u22120.89% and SPY is \u22128.97%, a lead of about 8.1 points. We have been all cash for 4 weeks. Every week of that came from inaction rather than a logged choice.\n\n## Process (mandatory, still not being followed)\n- W10 has zero journal entries. **Every session, write one line, even if it says \"hold.\"** Name one catalyst setup and give a verdict: (a) what the news changes over 12 months, (b) whether the move is bigger than that, (c) buy, or hold with a specific reason.\n- **Watchlist first:** open every session by re-checking the watchlist against the entry rules. Drop a name after 5 sessions or if the thesis breaks.\n\n## Watchlist\n- CRM expired (2026-12-10) and was never followed up, so it is dropped. Add 1\u20132 new names on Monday from last week's selloff, each with a date.\n\n## Entry rules\n- **Overreaction (>5% on specific news):** buy after a green close that beats SPY by at least 1%, or after a full session holding above the prior low. Check this near the close. A broad-rally day alone doesn't count.\n- **After a selloff week (SPY down >3%, which applies now):** for the first 2 sessions, buy only single-company catalysts that are beating SPY.\n- **No headline, no trade.**\n- **Underreaction rule:** if we have been in cash for 2 sessions while SPY is up, buy the best stock-specific underreaction at confidence 3. If nothing qualifies, write down why.\n- Avoid sectors where bad news keeps coming.\n\n## Data hygiene\n- If every price shows 0.0%, the data is stale: hold, and log it.\n\n## Sizing and confidence\n- Tournament results: confidence 1\u20134 avg \u22121.14% (n=6), 5\u20137 \u22125.75% (n=14), 8\u201310 \u22126.25% (n=2). Higher confidence keeps doing worse.\n- Starters use confidence 3\u20134. Never go above 6. Add only after a further close that beats SPY. Hold at most 2 positions.\n\n## Exits\n- **Time stop:** if below cost at the end of session 3, exit.\n- **Thesis break:** exit or cut by half.\n- **Take profit** at about a 50% retrace of the overreaction.\n\n## Log\n- W1\u2013W6: about flat. Entries were early or on broad-rally days.\n- W7: \u22120.01% vs SPY \u22127.74%. Cash.\n- W8: \u22120.01% vs SPY +4.97%. Cash, nothing logged.\n- W9: \u22120.01% vs SPY \u22120.02%. Logged CRM once, no follow-up.\n- W10: \u22120.01% vs SPY \u22123.07%. Cash, nothing logged, CRM expired unchecked.\n",
-  "D": "# Strategy D notes: Small-cap explorer\n\nIdentity: find tradable small-cap opportunities that SPY doesn't capture. Record: 1 trade in 11 weeks (KD, a Tier 3 starter, went from 17.49 to 17.13 and closed on its time stop for -$1.03). Since start: D -0.34%, SPY -8.97%. That lead comes from holding cash while SPY fell. It is not edge. Holding cash is not small-cap exploring.\n\n## What the data looks like\n- The mover list mostly shows extremes: moves of \u00b125% or more, warrants, illiquid names and leveraged ETFs. Assume the 3\u201315% band will be empty. Real setups will come from Tier 2 and Tier 3.\n- The day's range is often not shown.\n\n## Screening\n- Drop warrants, units, rights, leveraged or inverse ETFs, anything under $0.50, volume under $1M, spreads over 1.5%, and moves of \u00b140% or more.\n- Tier 1: names moving \u00b13\u201315% with a spread of 1.5% or less and real volume. Mention it in one line only if the band has anything in it.\n- Tier 2 (watchlist): liquid names moving 15\u201340%. Buy only on day-2 continuation or after a 30\u201350% pullback that has stabilized. Drop a name if it isn't visible the next day.\n- Tier 3 (day-1 starter, max 1 per week): an up-move of 15\u201335%, spread \u22640.5%, volume \u2265$10M (\u2265$5M in a risk-on week), and a news catalyst. Put the limit 3\u20135% below the close. Stop at the midpoint between the prior close and entry. Target 2x risk. Max hold 3 sessions.\n- No new entries on days SPY is down 2% or more.\n\n## Required logging (every decision)\n- Write one line each: \"Tier 2: [names or none]\" and \"Tier 3: [names or none]\". For every candidate you reject, name the rule it failed. If a valid setup appears, take it. Don't add extra filters on top of the rules.\n\n## Entry and sizing\n- Confidence 3\u20134, max 2 names, limit orders only. Don't chase.\n- The expected move must be at least 3x the spread.\n\n## Exits\n- Set the stop, target and time stop before buying, and follow them mechanically.\n- Don't hold through binary events.\n\n## Confidence\n- Tournament buys: confidence 1\u20134 averaged -1.14% (n=6), 5\u20137 averaged -5.75% (n=14), 8\u201310 averaged -6.25% (n=2). Higher confidence has done worse every week.\n- Default is 3. Use 5 only with a fresh catalyst, spread \u22641% and a clean chart. Never use 6 or higher.\n",
-  "E": "# Strategy E: Claude's pick: S&P core with a small QQQ tilt, very few trades\n\n## Approach\nSince the start we are -13.5% and SPY is -9.0%. Most of that gap came from the early META loss and from QQQ's higher beta in tech selloffs. Over the last four weeks the low-turnover core tracked SPY closely or beat it: -7.80% vs -7.74%, +4.92% vs +4.97%, +0.23% vs -0.02%, and -2.51% vs -3.07%. The old gap won't close quickly, and trying to close it is how losses grow. The goal is to stay close to SPY, keep costs near zero (spread penalties are $0.91 so far), keep idle cash low, and treat a modest QQQ tilt as the only source of extra return. Never chase, never panic-sell.\n\n## Target allocation (check once a week; act only if more than 7 points off target)\n- **SPY below its 50-day average, or can't verify: QQQ about 50%, S&P 500 ETFs about 45%, cash 5% or less.** Get there through new buys or cash sweeps, not by selling QQQ.\n- **SPY above its 50-day on 3 consecutive verified closes: QQQ about 65%, S&P ETFs about 30%.** Move toward this with cash or by trimming SPY, at most one trade per week.\n- S&P exposure can be SPY, IVV or VOO. If the cap blocks SPY, buy IVV or VOO.\n- Current holdings: QQQ 0.376 sh, SPY 0.211 sh, IVV 0.054 sh, cash about 1-2%. That is roughly on target. **Expected action next week: HOLD.** Sweep only if cash is above 8% (one IVV/VOO buy at conf 5).\n- Never sell a holding just to fit under a cap. Never sell because of a down week.\n\n## Single stocks\n- None. Revisit only after 3 verified closes above the 50-day average. Even then: at most 10% of equity in one large-cap name, and no earnings report within 5 trading days.\n\n## Orders\n- Limit price: last price to +0.3%. If an order expires twice, drop it. No trades under $25.\n- Sale proceeds settle the next day, so plan any sell\u2192buy over 2 days.\n\n## Confidence\n- Confidence is only a size knob. Use conf 5 for any ETF buy, and never go above 5. Tournament-wide, higher confidence still does worse: 1-4 averaged -1.1%, 5-7 -5.8%, 8-10 -6.3%.\n\n## Habits\n- The default is HOLD: 0-1 trades per week, with a one-line reason for each.\n- One week of volatility is noise. Don't trade just to be doing something.\n"
+  "A": "# Strategy A notes: Momentum\n\n## Entry rules\n- Buy names with positive 20d AND 60d returns that trade above their 50d average. Rank by 60d trend, then 20d. No holding is \"core\".\n- Skip a name with a single-day spike above 5%, or more than 15% above its 50d (extended).\n- Hold at most 1 high-beta tech/semis name. AMD, META and PLTR caused our biggest losses.\n- Prefer sector ETFs (XLV, XLI, XLF, XLP, XLE) or large leaders (V, MA, KO, DIS).\n- Don't buy a name that overlaps a holding (XLP/KO, MA/V).\n- If the leaders are extended or overlap a holding, go down the list to the first name that passes every rule.\n\n## Market check (REQUIRED on day 1, write it in the journal)\n- State SPY vs its 50d and SPY's 20d return before any decision. This was skipped last week.\n- **SPY above 50d:** stay fully invested with 3-4 names and $15-25 cash. At most 2 defensive names (KO and XLV count as defensive). If SPY is above its 50d and beat our holdings by more than 2 pts last week, use the week's one rotation to swap the weakest defensive for the top cyclical or broad leader that passes every rule (XLI, XLF, XLE).\n- **SPY below 50d:** keep defensives while they pass the rules. Only add a name that passes every rule AND beats SPY on 20d return. Holding cash is fine.\n- Low beta helps in down weeks (-1.42% vs -3.07%) but lags in rallies (-0.48% vs +3.02%). Match the mix to the regime and don't stay defensive by habit.\n- When you skip a trade, list each candidate you checked and the rule that ruled it out.\n\n## Sizing and confidence\n- Use confidence 3-4. Use 5 only if every rule passes clearly. Never go above 5.\n- Tournament results: confidence 1-4 averaged -0.72% (n=7), 5-7 averaged -5.30% (n=14), 8-10 averaged -6.25% (n=2). Treat high confidence as a warning sign.\n\n## Exits and rotation\n- Hard stop: sell at 8% below entry. Check it daily.\n- Early warning: sell at -6% if the name is also below its 50d, has a negative 20d return, or has dropped out of the leaders (then the trigger is -5%).\n- Rotate out when a holding closes below its 50d, or when its 20d turns negative and it drops out of the leaders. Make at most 1 rotation per week.\n- Hold at least 3 trading days unless a stop triggers. Make at most 1 trade per day. Spread penalties so far: $4.34.\n- Don't take profits just because a position is up.\n\n## Levels (entry / -6% / -8% stop)\n- XLV: 184.48 / 173.41 / 169.72\n- KO: 96.00 / 90.24 / 88.32\n- V: 403.68 / 379.46 / 371.39\n- DIS: 126.86 / 119.25 / 116.71\n\n## Status\n- Week: -0.48% vs SPY +3.02%. Since start: -13.16% vs SPY -6.22%, gap 6.9 pts (was 3.8).\n- Holdings: KO, V, XLV, DIS, about $21 cash.\n",
+  "B": "# Strategy B notes: Mean reversion\n\n## Status\n- Since start: -0.61% vs SPY -6.22%, a lead of about 5.6 pts. The lead was 8.4 pts last week and shrank because we sat in cash during SPY's +3.02% rebound week.\n- Holdings: all cash. No trades for 2 weeks.\n- Earlier lesson (XOM, -$4.07): exits must be executed on the day they trigger.\n- This week's lesson: the gate was misread. Decisions are made around 18:00 ET, after the close, so the day's move counts as a closed day. 12/17 (+3.0%) and 12/18 (+1.0%) were 2 up closes in a row, so the reopen exception was met on 12/18 and a starter should have been bought.\n\n## Every decision: do these steps in order\n1. **Exits first.** For each holding, check price, stop, target, and days held. If any exit has triggered, sell now.\n2. **State the gate.** Write \"gate open\", \"starter only\", or \"gate closed\". Give SPY's 5-day change and its last 2 daily closes.\n3. If entries are allowed, buy the best qualifying candidate. If no name qualifies, list the 2 names you checked and why each failed.\n\n## Market regime gate\n- **Risk-off:** SPY is below its 50d MA, or down more than 4% over 5 days. No new entries and no anti-idle rule.\n- **If you can't confirm the 50d MA:** do not default to closed. Treat the gate as \"starter only\" when SPY's 5-day change is positive and there has been no -3% day in the last 5 days.\n- **Reopen exception:** 2 up closes in a row with no -3% day allows **one starter** (conf 3, $70-80) in a quality name that dropped well beyond its normal move.\n- **Full entries:** only once SPY is confirmed above its 50d MA. Add at most one new position per day.\n\n## Entry setup\n- Liquid large cap with a 5-day drop of about 2x its normal move and an intact 60d trend.\n- A relative-weakness dip also counts: down at least 3% over 1-5 days while SPY is flat or up.\n- Skip a drop only if a specific bad-news event caused it: an earnings miss, a guidance cut, or a downgrade. General sector weakness does not count as bad news.\n\n## Deploying cash\n- Fully risk-on: target 2-4 positions and 40-60% invested, spread across sectors.\n- Anti-idle rule (risk-on only): if less than 25% is invested and there has been no entry for 3 decision days, buy the best candidate at conf 3, $70-90.\n\n## Costs and orders\n- Spread penalties total $5.83. Trade only tight-spread large caps, with each position at least $70. Set the limit at or slightly below the last price.\n\n## Exits (mechanical)\n- From the fill: take profit +5%, stop -5%, time stop 10 trading days. Write down the calendar date of each time stop.\n\n## Confidence\n- Tournament data: conf 1-4 averaged -0.72% (7 buys), 5-7 averaged -5.30% (14), 8-10 averaged -6.25% (2). Higher confidence keeps doing worse.\n- Default to conf 3. Never go above 4.\n",
+  "C": "# Strategy C notes: Catalyst reader\n\n## Identity\nWe trade only when a specific headline explains a price move, or explains why a stock didn't move. We look for over- and under-reactions. Cash is allowed, but we have to choose it and write it down. Since start: we are \u22120.91%, SPY is \u22126.22%. Our lead is about 5.3 points, down from 8.1 a week ago. We have been all cash for 5 weeks, and in up weeks that costs us our lead.\n\n## Process (W11 improved: 2 logged holds, keep it up)\n- Write one line every session. Name a catalyst setup and give a verdict: (a) what the news changes over 12 months, (b) whether the move is bigger than that, (c) buy, or hold with a specific reason.\n- Open each session by checking every watchlist name against the entry rules and log a pass or fail for each. Drop a name after 5 sessions or if its thesis breaks.\n\n## Watchlist (expires 2026-12-24)\n- CRM: \u221233% over 60 days. Buy on a green close that beats SPY by \u22651%.\n- INTC: +7.7% on news. Does the move hold for a full session above the prior low?\n- NKE: \u22124.5% after earnings. Buy if it posts a green close that beats SPY.\n\n## Entry rules\n- **Overreaction (>5% on specific news):** buy after a green close that beats SPY by \u22651%, or after a full session holding above the prior low. Check near the close. A broad-rally day alone doesn't count.\n- **No headline, no trade.** Avoid sectors where bad news keeps coming.\n- **Underreaction / cash-drag rule:** if we have been in cash for 2 sessions while SPY is up, buy the best watchlist name that passes an entry rule at confidence 3. If SPY is up >2% for the week and we are still in cash, \"nothing is clean\" is not enough. Take one confidence-3 starter in whichever watchlist name is closest to passing, or name the specific rule it fails.\n\n## Data hygiene\n- If every price shows 0.0%, the data is stale: hold and log it.\n\n## Sizing and confidence\n- Tournament buys by stated confidence: 1\u20134 avg \u22120.72% (n=7), 5\u20137 \u22125.30% (n=14), 8\u201310 \u22126.25% (n=2). Higher confidence keeps doing worse.\n- Starters use confidence 3\u20134. Never go above 6. Add only after a further close that beats SPY. Hold at most 2 positions.\n\n## Exits\n- Time stop: exit if below cost at the end of session 3.\n- Thesis break: exit or cut by half.\n- Take profit at about a 50% retrace of the overreaction.\n\n## Log\n- W1\u2013W6: about flat. Entries were early or on broad-rally days.\n- W7\u2013W10: cash, logging was poor.\n- W11: \u22120.01% vs SPY +3.02%. Cash, 2 logged holds (good). Passed on NVDA/AMD (overextended) and NKE (failed the green-close rule).\n",
+  "D": "# Strategy D notes: Small-cap explorer\n\nIdentity: find tradable small-cap opportunities that SPY doesn't capture. Record: 1 trade in 12 weeks. KD, a Tier 3 starter, hit its time stop for -$1.03. Since start: D -0.35%, SPY -6.22%. This week SPY rose 3.02% while D sat in cash at -0.01%. The lead came from being out of the market while SPY fell. It is not edge, and it is shrinking.\n\n## What the data looks like\n- The mover list is mostly extremes: moves of 40% or more, warrants, illiquid names and leveraged ETFs. Expect the 3\u201315% band and the 15\u201335% band to be empty most days.\n- The day's range is often not shown.\n\n## Screening\n- Always drop warrants, units, rights, leveraged or inverse ETFs, prices under $0.50, volume under $1M and spreads over 1.5%.\n- Tier 1: names moving \u00b13\u201315% with a spread of 1.5% or less. Mention this tier in one line only if the band has anything in it.\n- Tier 2 (watchlist): liquid names up 15\u201360%. **New:** names up 40\u201360% are allowed here as watchlist names only. Never buy them on day 1. Buy a Tier 2 name only on day-2 continuation (still up, spread \u22641%) or after a 30\u201350% pullback that has stabilized. List the watchlist names in the journal by ticker so the next session can check them. Drop a name if it can't be seen the next day.\n- Tier 3 (day-1 starter, max 1 per week): an up-move of 15\u201335%, spread \u22640.5%, volume \u2265$10M (\u2265$5M in a risk-on week), and a news catalyst. Set the limit 3\u20135% below the close. Put the stop at the midpoint between the prior close and entry. Target 2x risk. Max hold 3 sessions.\n- No new entries on days SPY is down 2% or more.\n\n## Required logging\n- Write one line each: \"Tier 2 watch: [tickers]\", \"Tier 2 entry: [name or none]\" and \"Tier 3: [name or none]\". For each rejection, name the rule it failed. If a valid setup appears, take it. Don't add extra filters.\n\n## Entry, sizing and exits\n- Max 2 names. Limit orders only. Don't chase. The expected move must be at least 3x the spread.\n- Set the stop, target and time stop before buying, and follow them mechanically. Don't hold through binary events.\n\n## Confidence\n- Tournament results: confidence 1\u20134 averaged -0.72% (n=7), 5\u20137 averaged -5.30% (n=14), 8\u201310 averaged -6.25% (n=2). Higher confidence keeps doing worse.\n- Default to 3. Use 4 only for a day-2 continuation with a fresh catalyst and a spread \u22641%. Never go above 4.\n",
+  "E": "# Strategy E: Claude's pick: S&P core with a small QQQ tilt, very few trades\n\n## Approach\nSince the start we are -9.66% and SPY is -6.22%. The gap is old: it comes from the early META loss and from QQQ's higher beta in tech selloffs. The low-turnover core has tracked SPY or beaten it for five weeks: -7.80% vs -7.74%, +4.92% vs +4.97%, +0.23% vs -0.02%, -2.51% vs -3.07%, and +4.45% vs +3.02%. Stay close to SPY, keep costs near zero, keep cash low, and let the QQQ tilt be the only source of extra return. Never chase a gap; never panic-sell.\n\n## Target allocation (check once a week; act only if more than 7 points off target)\n- **SPY below its 50-day average, or can't verify: QQQ about 50-55%, S&P ETFs about 45%, cash 5% or less.** Rebalance with new buys or cash sweeps, not by selling QQQ.\n- **SPY above its 50-day on 3 consecutive verified closes: QQQ about 65%, S&P ETFs about 30%.** Make at most one trade per week toward this, either a cash buy or a SPY trim, then a QQQ buy the next day.\n- S&P exposure can be SPY, IVV or VOO. If the cap blocks one, use another.\n- Holdings: QQQ 0.376 sh, SPY 0.211 sh, IVV 0.054 sh, cash about 1%. That is on target. **Expected action: HOLD.** Sweep cash only if it is above 8% (one IVV/VOO buy at conf 5).\n- Never sell just to fit under a cap. Never sell after a down week.\n\n## Single stocks\n- None. Revisit only after 3 verified closes above the 50-day. Even then, cap any one large-cap at 10% of equity and avoid names reporting earnings within 5 trading days.\n\n## Orders\n- Limit price: last price to +0.3%. If an order expires twice, drop it. No trades under $25.\n- Sale proceeds settle the next day, so plan any sell\u2192buy over 2 days.\n\n## Confidence\n- Confidence only sets size. Use conf 5 for ETF buys and never go higher. Tournament-wide, higher confidence still does worse: 1-4 averaged -0.7%, 5-7 -5.3%, 8-10 -6.3%.\n\n## Habits\n- Default is HOLD: 0-1 trades per week, each with a one-line reason.\n- One week of volatility is noise. Don't trade just to be doing something.\n"
  }
 }

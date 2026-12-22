@@ -3,7 +3,7 @@
   "A": {
    "name": "Momentum",
    "level": 1,
-   "ai_cost": 0.7971,
+   "ai_cost": 0.8144,
    "positions": {
     "DIS": {
      "cost_basis": 44.947559,
@@ -23,7 +23,7 @@
     "XLV": {
      "cost_basis": 129.68817,
      "qty": 0.703,
-     "reserved_qty": 0.0
+     "reserved_qty": 0.703
     }
    },
    "cash": 21.27,
@@ -32,15 +32,15 @@
   "B": {
    "name": "Mean reversion",
    "level": 3,
-   "ai_cost": 0.7644,
+   "ai_cost": 0.7795,
    "positions": {},
-   "cash": 497.66,
+   "cash": 423.03,
    "penalty_paid": 5.8295
   },
   "C": {
    "name": "Catalyst reader",
    "level": 4,
-   "ai_cost": 0.8903,
+   "ai_cost": 0.9017,
    "positions": {},
    "cash": 496.32,
    "penalty_paid": 0.4118
@@ -48,7 +48,7 @@
   "D": {
    "name": "Small-cap explorer",
    "level": 4,
-   "ai_cost": 0.7806,
+   "ai_cost": 0.7907,
    "positions": {},
    "cash": 498.97,
    "penalty_paid": 0.0858
@@ -56,7 +56,7 @@
   "E": {
    "name": "Claude's pick",
    "level": 4,
-   "ai_cost": 0.8473,
+   "ai_cost": 0.8567,
    "positions": {
     "IVV": {
      "cost_basis": 39.931032,
@@ -343,13 +343,22 @@
    "date": "2026-12-17"
   },
   {
-   "date": "2026-12-18",
    "A": 434.1853,
    "B": 496.9392,
    "C": 495.4747,
    "D": 498.2369,
    "E": 451.6953,
-   "SPY": 468.8852
+   "SPY": 468.8852,
+   "date": "2026-12-18"
+  },
+  {
+   "date": "2026-12-22",
+   "A": 437.7588,
+   "B": 496.8789,
+   "C": 495.4157,
+   "D": 498.1807,
+   "E": 447.9477,
+   "SPY": 469.0013
   }
  ],
  "weekly": [
@@ -4848,6 +4857,91 @@
    "self_assessment": "Held QQQ/S&P core with no trades, +4.45% vs SPY +3.02%; fifth straight week tracking or beating SPY.",
    "confidence_beat_spy": 5,
    "cost": 0.03828
+  },
+  {
+   "ts": "2026-12-22T19:52:46+00:00",
+   "kind": "decision",
+   "strategy": "A",
+   "slot": "slot 1, check-in level 1/day",
+   "summary": "I couldn't see SPY's 50d or 20d figures, but SPY's +5.6% over 5 days is a rally, so I'm assuming it is above its 50d. I'm using the weekly rotation to sell XLV, which lags, and I'll buy AMZN or a similar leader tomorrow.",
+   "orders": [
+    {
+     "action": "sell",
+     "symbol": "XLV",
+     "sell_fraction": 1,
+     "limit_price": 178.3,
+     "confidence": 3,
+     "reasoning": "SPY is up 5.6% over 5 days and beat our holdings by more than 2 pts. This is the week's one rotation: sell XLV, the weakest defensive, and buy a cyclical or broad leader like AMZN once the cash settles.",
+     "result": "placed sell 0.703 @ 178.3"
+    }
+   ],
+   "cost": 0.01735,
+   "usage": {
+    "input_tokens": 3814,
+    "output_tokens": 972
+   }
+  },
+  {
+   "ts": "2026-12-22T19:52:52+00:00",
+   "kind": "decision",
+   "strategy": "B",
+   "slot": "slot 1, check-in level 3/day",
+   "summary": "Gate is starter only (SPY +5.6% over 5d, two prior up closes, no -3% day). I'm buying one small LLY starter as a relative-weakness dip in an intact trend.",
+   "orders": [
+    {
+     "action": "buy",
+     "symbol": "LLY",
+     "amount_usd": 75,
+     "limit_price": 1318.5,
+     "confidence": 3,
+     "reasoning": "Starter only: SPY +5.6% over 5d with two prior up closes and no -3% day. LLY is lagging SPY by about 7.7 pts with an intact 60d trend (+11.4%) and no specific bad news. Exits: +5% target, -5% stop, time stop 10 trading days, which is 2027-01-07.",
+     "result": "placed buy 0.0566 @ 1318.5 (amount cut to $74.65 by the 15% position cap)"
+    }
+   ],
+   "cost": 0.01513,
+   "usage": {
+    "input_tokens": 3627,
+    "output_tokens": 788
+   }
+  },
+  {
+   "ts": "2026-12-22T19:52:54+00:00",
+   "kind": "decision",
+   "strategy": "C",
+   "slot": "slot 1, check-in level 4/day",
+   "summary": "Hold cash, logged: SPY +5.6% in 5 days but nothing is clean. The NVDA succession and AMD -6.7% moves look like a chip pullback after a spike, and the analyst notes are noise. Watchlist check: CRM, INTC and NKE have no fresh data, so none passes.",
+   "orders": [],
+   "cost": 0.01137,
+   "usage": {
+    "input_tokens": 4817,
+    "output_tokens": 174
+   }
+  },
+  {
+   "ts": "2026-12-22T19:52:55+00:00",
+   "kind": "decision",
+   "strategy": "D",
+   "slot": "slot 1, check-in level 4/day",
+   "summary": "Hold. Tier 3: none (no mover is in the 15\u201335% range). Tier 2 watch: VBIO +49.7% (spread 0.92%, volume $6.6M, so it is watchlist only and not a day-1 buy), JDZG +40.5% and DAVA +42.0% (both fail the $1M volume screen). Tier 2 entry: none. Tier 1: the 3\u201315% band is empty. Everything else is a warrant or fails the spread, volume or move screens.",
+   "orders": [],
+   "cost": 0.01016,
+   "usage": {
+    "input_tokens": 3914,
+    "output_tokens": 233
+   }
+  },
+  {
+   "ts": "2026-12-22T19:52:57+00:00",
+   "kind": "decision",
+   "strategy": "E",
+   "slot": "slot 1, check-in level 4/day",
+   "summary": "Portfolio is on target (QQQ ~56%, S&P ETFs ~43%, cash ~1%). Cash is well below the 8% sweep threshold, so I'm holding.",
+   "orders": [],
+   "cost": 0.00943,
+   "usage": {
+    "input_tokens": 4052,
+    "output_tokens": 133
+   }
   }
  ],
  "spend": {
@@ -4875,14 +4969,14 @@
   },
   "2026-12": {
    "by_strategy": {
-    "A": 0.177622,
-    "B": 0.160824,
-    "C": 0.176018,
-    "D": 0.157128,
-    "E": 0.149876
+    "A": 0.19497,
+    "B": 0.175958,
+    "C": 0.187392,
+    "D": 0.167286,
+    "E": 0.15931
    },
-   "calls": 30,
-   "total": 0.821468
+   "calls": 35,
+   "total": 0.884916
   }
  },
  "budget": {

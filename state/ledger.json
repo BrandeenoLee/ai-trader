@@ -284,28 +284,25 @@
       "E": 447.9477,
       "SPY": 469.0013,
       "date": "2026-12-22"
+    },
+    {
+      "A": 439.8375,
+      "B": 496.8675,
+      "C": 495.4046,
+      "D": 498.1702,
+      "E": 452.0092,
+      "SPY": 472.4058,
+      "date": "2026-12-23"
     }
   ],
   "started": "2026-10-08",
   "strategies": {
     "A": {
-      "ai_cost": 0.814424,
+      "ai_cost": 0.828054,
       "cash": 21.270192,
       "checkin_level": 1,
-      "penalty_paid": 4.340846,
-      "pending_orders": [
-        {
-          "client_id": "A-4a38d3d2410d",
-          "confidence": 3,
-          "limit_price": 178.3,
-          "order_id": "b8f28f9b-858a-447c-aba6-a4b8a8c9c3c6",
-          "penalty_pct": 0.0005,
-          "qty": 0.703,
-          "side": "sell",
-          "submitted": "2026-12-22T14:52:35.497002-05:00",
-          "symbol": "XLV"
-        }
-      ],
+      "penalty_paid": 4.40358,
+      "pending_orders": [],
       "positions": {
         "DIS": {
           "cost_basis": 44.947559,
@@ -321,45 +318,32 @@
           "cost_basis": 109.759977,
           "qty": 0.2719,
           "reserved_qty": 0.0
-        },
-        "XLV": {
-          "cost_basis": 129.68817,
-          "qty": 0.703,
-          "reserved_qty": 0.703
         }
       },
-      "realized_pnl": -64.477641,
+      "realized_pnl": -68.761323,
       "reserved": 0.0,
-      "trades": 12,
-      "unsettled": []
+      "trades": 13,
+      "unsettled": [
+        {
+          "amount": 125.404488,
+          "settles": "2026-12-24"
+        }
+      ]
     },
     "B": {
-      "ai_cost": 0.779534,
-      "cash": 423.031319,
+      "ai_cost": 0.790926,
+      "cash": 497.658419,
       "checkin_level": 3,
       "penalty_paid": 5.829522,
-      "pending_orders": [
-        {
-          "client_id": "B-94f4d2e40e89",
-          "confidence": 3,
-          "limit_price": 1318.5,
-          "order_id": "cde3b798-fc31-46dd-8337-2a37531627a3",
-          "penalty_pct": 0.002422,
-          "qty": 0.0566,
-          "reserved_cash": 74.6271,
-          "side": "buy",
-          "submitted": "2026-12-22T14:52:35.497002-05:00",
-          "symbol": "LLY"
-        }
-      ],
+      "pending_orders": [],
       "positions": {},
       "realized_pnl": -2.341581,
-      "reserved": 74.6271,
+      "reserved": 0.0,
       "trades": 8,
       "unsettled": []
     },
     "C": {
-      "ai_cost": 0.901682,
+      "ai_cost": 0.912832,
       "cash": 496.317413,
       "checkin_level": 4,
       "penalty_paid": 0.411788,
@@ -371,7 +355,7 @@
       "unsettled": []
     },
     "D": {
-      "ai_cost": 0.790738,
+      "ai_cost": 0.801198,
       "cash": 498.971407,
       "checkin_level": 4,
       "penalty_paid": 0.08575,
@@ -383,7 +367,7 @@
       "unsettled": []
     },
     "E": {
-      "ai_cost": 0.85674,
+      "ai_cost": 0.86596,
       "cash": 4.903114,
       "checkin_level": 4,
       "penalty_paid": 0.914199,

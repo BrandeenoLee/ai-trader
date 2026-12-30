@@ -311,30 +311,44 @@
       "E": 452.9744,
       "SPY": 474.7722,
       "date": "2026-12-29"
+    },
+    {
+      "A": 440.4528,
+      "B": 495.6856,
+      "C": 495.3281,
+      "D": 498.092,
+      "E": 447.5294,
+      "SPY": 469.1302,
+      "date": "2026-12-30"
     }
   ],
   "started": "2026-10-08",
   "strategies": {
     "A": {
-      "ai_cost": 0.8954,
-      "cash": 82.00248,
+      "ai_cost": 0.909552,
+      "cash": 20.13481,
       "checkin_level": 2,
-      "penalty_paid": 4.40358,
+      "penalty_paid": 4.435843,
       "pending_orders": [
         {
-          "client_id": "A-0799bdd0d004",
-          "confidence": 4,
-          "limit_price": 274.5,
-          "order_id": "5fe21996-937b-4a39-a29d-57b14ba9073d",
-          "penalty_pct": 0.0005,
-          "qty": 0.2356,
-          "reserved_cash": 64.6722,
+          "client_id": "A-ba03fb7cb911",
+          "confidence": 3,
+          "limit_price": 289.5,
+          "order_id": "b2b7381b-f941-48e9-8502-4e7d68f63931",
+          "penalty_pct": 0.004505,
+          "qty": 0.2141,
+          "reserved_cash": 61.981950000000005,
           "side": "buy",
-          "submitted": "2026-12-29T15:42:46.817402-05:00",
-          "symbol": "AMZN"
+          "submitted": "2026-12-30T15:10:03.767005-05:00",
+          "symbol": "MCD"
         }
       ],
       "positions": {
+        "AMZN": {
+          "cost_basis": 64.55792,
+          "qty": 0.2356,
+          "reserved_qty": 0.0
+        },
         "DIS": {
           "cost_basis": 44.947559,
           "qty": 0.3543,
@@ -352,37 +366,30 @@
         }
       },
       "realized_pnl": -68.761323,
-      "reserved": 64.6722,
-      "trades": 13,
+      "reserved": 61.98195,
+      "trades": 14,
       "unsettled": []
     },
     "B": {
-      "ai_cost": 0.855968,
-      "cash": 423.699623,
+      "ai_cost": 0.866482,
+      "cash": 423.64204,
       "checkin_level": 2,
-      "penalty_paid": 5.829522,
-      "pending_orders": [
-        {
-          "client_id": "B-5477ff1932b3",
-          "confidence": 3,
-          "limit_price": 477.77,
-          "order_id": "3a797c2d-2a4d-4b31-8c03-576fe2e8425b",
-          "penalty_pct": 0.000942,
+      "penalty_paid": 5.89918,
+      "pending_orders": [],
+      "positions": {
+        "AMD": {
+          "cost_basis": 74.016379,
           "qty": 0.1548,
-          "reserved_cash": 73.95879599999999,
-          "side": "buy",
-          "submitted": "2026-12-29T15:42:46.817402-05:00",
-          "symbol": "AMD"
+          "reserved_qty": 0.0
         }
-      ],
-      "positions": {},
+      },
       "realized_pnl": -2.341581,
-      "reserved": 73.958796,
-      "trades": 8,
+      "reserved": 0.0,
+      "trades": 9,
       "unsettled": []
     },
     "C": {
-      "ai_cost": 0.976906,
+      "ai_cost": 0.989288,
       "cash": 496.317413,
       "checkin_level": 3,
       "penalty_paid": 0.411788,
@@ -394,7 +401,7 @@
       "unsettled": []
     },
     "D": {
-      "ai_cost": 0.86833,
+      "ai_cost": 0.879448,
       "cash": 498.971407,
       "checkin_level": 3,
       "penalty_paid": 0.08575,
@@ -406,7 +413,7 @@
       "unsettled": []
     },
     "E": {
-      "ai_cost": 0.920192,
+      "ai_cost": 0.929812,
       "cash": 4.903114,
       "checkin_level": 3,
       "penalty_paid": 0.914199,

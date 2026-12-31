@@ -3,8 +3,13 @@
   "A": {
    "name": "Momentum",
    "level": 2,
-   "ai_cost": 0.9096,
+   "ai_cost": 0.9201,
    "positions": {
+    "AMZN": {
+     "cost_basis": 64.55792,
+     "qty": 0.2356,
+     "reserved_qty": 0.0
+    },
     "DIS": {
      "cost_basis": 44.947559,
      "qty": 0.3543,
@@ -20,23 +25,23 @@
      "qty": 0.2719,
      "reserved_qty": 0.0
     },
-    "AMZN": {
-     "qty": 0.2356,
-     "cost_basis": 64.55792,
+    "MCD": {
+     "qty": 0.2141,
+     "cost_basis": 62.063319,
      "reserved_qty": 0.0
     }
    },
-   "cash": 20.13,
-   "penalty_paid": 4.4358
+   "cash": 20.05,
+   "penalty_paid": 4.7142
   },
   "B": {
    "name": "Mean reversion",
    "level": 2,
-   "ai_cost": 0.8665,
+   "ai_cost": 0.877,
    "positions": {
     "AMD": {
-     "qty": 0.1548,
      "cost_basis": 74.016379,
+     "qty": 0.1548,
      "reserved_qty": 0.0
     }
    },
@@ -46,7 +51,7 @@
   "C": {
    "name": "Catalyst reader",
    "level": 3,
-   "ai_cost": 0.9893,
+   "ai_cost": 1.0018,
    "positions": {},
    "cash": 496.32,
    "penalty_paid": 0.4118
@@ -54,15 +59,15 @@
   "D": {
    "name": "Small-cap explorer",
    "level": 3,
-   "ai_cost": 0.8794,
+   "ai_cost": 0.896,
    "positions": {},
-   "cash": 498.97,
+   "cash": 424.98,
    "penalty_paid": 0.0858
   },
   "E": {
    "name": "Claude's pick",
    "level": 3,
-   "ai_cost": 0.9298,
+   "ai_cost": 0.9394,
    "positions": {
     "IVV": {
      "cost_basis": 39.931032,
@@ -394,13 +399,22 @@
    "date": "2026-12-29"
   },
   {
-   "date": "2026-12-30",
    "A": 440.4528,
    "B": 495.6856,
    "C": 495.3281,
    "D": 498.092,
    "E": 447.5294,
-   "SPY": 469.1302
+   "SPY": 469.1302,
+   "date": "2026-12-30"
+  },
+  {
+   "date": "2026-12-31",
+   "A": 435.9494,
+   "B": 494.8569,
+   "C": 495.3156,
+   "D": 498.0754,
+   "E": 445.0029,
+   "SPY": 466.3963
   }
  ],
  "weekly": [
@@ -5441,6 +5455,93 @@
     "input_tokens": 4070,
     "output_tokens": 148
    }
+  },
+  {
+   "ts": "2026-12-31T20:29:11+00:00",
+   "kind": "fill",
+   "strategy": "A",
+   "symbol": "MCD",
+   "order_id": "b2b7381b-f941-48e9-8502-4e7d68f63931",
+   "fill_price": 288.58,
+   "side": "buy",
+   "qty": 0.2141,
+   "eff_price": 289.88005289999995,
+   "cost": 62.06331932588999
+  },
+  {
+   "ts": "2026-12-31T20:29:14+00:00",
+   "kind": "decision",
+   "strategy": "A",
+   "slot": "slot 1, check-in level 2/day",
+   "summary": "Hold. SPY's 50d and 20d aren't shown, so I used its 5d return (-1.5%) as a stand-in, which says mild pullback. No stops are near (AMZN -1.5%, KO -2.8%, MCD -0.7%), cash is only $20, and I made a buy yesterday and have no new cash to deploy.",
+   "orders": [],
+   "cost": 0.01053,
+   "usage": {
+    "input_tokens": 4343,
+    "output_tokens": 184
+   }
+  },
+  {
+   "ts": "2026-12-31T20:29:16+00:00",
+   "kind": "decision",
+   "strategy": "B",
+   "slot": "slot 1, check-in level 2/day",
+   "summary": "Gate closed: SPY is down 1.5% over 5 days and 0.9% today, and its 50d MA can't be confirmed, so I'm making no new entries. I'm holding AMD at -2.6%, which is above the -5% stop (about 454) and below the +5% target, and the time stop hasn't hit.",
+   "orders": [],
+   "cost": 0.01049,
+   "usage": {
+    "input_tokens": 3799,
+    "output_tokens": 289
+   }
+  },
+  {
+   "ts": "2026-12-31T20:29:19+00:00",
+   "kind": "decision",
+   "strategy": "C",
+   "slot": "slot 1, check-in level 3/day",
+   "summary": "Hold cash: SPY is -0.9% today and -1.5% over 5 days, so the cash-drag rule (SPY up >2% for the week) isn't triggered. None of today's headlines is material: Meta's settlement and court loss, Disney's job cuts, and Tesla's Cybercab terms and loss of Anthropic access are small or already priced. Watchlist: NVDA -1.2% (no catalyst, still below its 50d MA, so it fails the green-close rule), META -0.6% (no stabilization yet), and the broad market sell-off on a day with no company-specific news.",
+   "orders": [],
+   "cost": 0.01255,
+   "usage": {
+    "input_tokens": 4943,
+    "output_tokens": 266
+   }
+  },
+  {
+   "ts": "2026-12-31T20:29:27+00:00",
+   "kind": "decision",
+   "strategy": "D",
+   "slot": "slot 1, check-in level 3/day",
+   "summary": "No small-cap setups pass the screens (movers are extremes, warrants, or wide-spread). Taking the idle-cash IWM trial buy at the small size cap.",
+   "orders": [
+    {
+     "action": "buy",
+     "symbol": "IWM",
+     "limit_price": 262,
+     "amount_usd": 74,
+     "confidence": 3,
+     "reasoning": "Idle-cash trial: last session of the week, no Tier 1/2/3 setup, SPY down 0.9% (not 2%+). Small position with a 5% stop.",
+     "result": "placed buy 0.2824 @ 262.0"
+    }
+   ],
+   "cost": 0.01652,
+   "usage": {
+    "input_tokens": 4358,
+    "output_tokens": 780
+   }
+  },
+  {
+   "ts": "2026-12-31T20:29:28+00:00",
+   "kind": "decision",
+   "strategy": "E",
+   "slot": "slot 1, check-in level 3/day",
+   "summary": "Portfolio is on target (QQQ ~56%, S&P ETFs ~43%, cash ~1%). Cash is below the 8% sweep threshold, it's a holiday week, and I don't sell after a down day, so I'm holding.",
+   "orders": [],
+   "cost": 0.00961,
+   "usage": {
+    "input_tokens": 4050,
+    "output_tokens": 151
+   }
   }
  ],
  "spend": {
@@ -5468,14 +5569,14 @@
   },
   "2026-12": {
    "by_strategy": {
-    "A": 0.290098,
-    "B": 0.262906,
-    "C": 0.274998,
-    "D": 0.255996,
-    "E": 0.232382
+    "A": 0.300624,
+    "B": 0.273394,
+    "C": 0.287544,
+    "D": 0.272512,
+    "E": 0.241992
    },
-   "calls": 55,
-   "total": 1.31638
+   "calls": 60,
+   "total": 1.376066
   }
  },
  "budget": {

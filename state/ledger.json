@@ -320,29 +320,25 @@
       "E": 447.5294,
       "SPY": 469.1302,
       "date": "2026-12-30"
+    },
+    {
+      "A": 435.9494,
+      "B": 494.8569,
+      "C": 495.3156,
+      "D": 498.0754,
+      "E": 445.0029,
+      "SPY": 466.3963,
+      "date": "2026-12-31"
     }
   ],
   "started": "2026-10-08",
   "strategies": {
     "A": {
-      "ai_cost": 0.909552,
-      "cash": 20.13481,
+      "ai_cost": 0.920078,
+      "cash": 20.053441,
       "checkin_level": 2,
-      "penalty_paid": 4.435843,
-      "pending_orders": [
-        {
-          "client_id": "A-ba03fb7cb911",
-          "confidence": 3,
-          "limit_price": 289.5,
-          "order_id": "b2b7381b-f941-48e9-8502-4e7d68f63931",
-          "penalty_pct": 0.004505,
-          "qty": 0.2141,
-          "reserved_cash": 61.981950000000005,
-          "side": "buy",
-          "submitted": "2026-12-30T15:10:03.767005-05:00",
-          "symbol": "MCD"
-        }
-      ],
+      "penalty_paid": 4.714184,
+      "pending_orders": [],
       "positions": {
         "AMZN": {
           "cost_basis": 64.55792,
@@ -359,6 +355,11 @@
           "qty": 1.3527,
           "reserved_qty": 0.0
         },
+        "MCD": {
+          "cost_basis": 62.063319,
+          "qty": 0.2141,
+          "reserved_qty": 0.0
+        },
         "V": {
           "cost_basis": 109.759977,
           "qty": 0.2719,
@@ -366,12 +367,12 @@
         }
       },
       "realized_pnl": -68.761323,
-      "reserved": 61.98195,
-      "trades": 14,
+      "reserved": -0.0,
+      "trades": 15,
       "unsettled": []
     },
     "B": {
-      "ai_cost": 0.866482,
+      "ai_cost": 0.87697,
       "cash": 423.64204,
       "checkin_level": 2,
       "penalty_paid": 5.89918,
@@ -389,7 +390,7 @@
       "unsettled": []
     },
     "C": {
-      "ai_cost": 0.989288,
+      "ai_cost": 1.001834,
       "cash": 496.317413,
       "checkin_level": 3,
       "penalty_paid": 0.411788,
@@ -401,19 +402,32 @@
       "unsettled": []
     },
     "D": {
-      "ai_cost": 0.879448,
-      "cash": 498.971407,
+      "ai_cost": 0.895964,
+      "cash": 424.982607,
       "checkin_level": 3,
       "penalty_paid": 0.08575,
-      "pending_orders": [],
+      "pending_orders": [
+        {
+          "client_id": "D-dfce094f3f4d",
+          "confidence": 3,
+          "limit_price": 262.0,
+          "order_id": "614a6f70-8f62-4560-9fe0-84c9166164d3",
+          "penalty_pct": 0.0005,
+          "qty": 0.2824,
+          "reserved_cash": 73.9888,
+          "side": "buy",
+          "submitted": "2026-12-31T15:29:10.873504-05:00",
+          "symbol": "IWM"
+        }
+      ],
       "positions": {},
       "realized_pnl": -1.028593,
-      "reserved": 0.0,
+      "reserved": 73.9888,
       "trades": 2,
       "unsettled": []
     },
     "E": {
-      "ai_cost": 0.929812,
+      "ai_cost": 0.939422,
       "cash": 4.903114,
       "checkin_level": 3,
       "penalty_paid": 0.914199,

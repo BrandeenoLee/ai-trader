@@ -329,14 +329,23 @@
       "E": 445.0029,
       "SPY": 466.3963,
       "date": "2026-12-31"
+    },
+    {
+      "A": 435.9798,
+      "B": 494.9405,
+      "C": 495.3156,
+      "D": 497.8896,
+      "E": 444.4693,
+      "SPY": 465.7257,
+      "date": "2027-01-01"
     }
   ],
   "started": "2026-10-08",
   "strategies": {
     "A": {
-      "ai_cost": 0.920078,
+      "ai_cost": 0.971422,
       "cash": 20.053441,
-      "checkin_level": 2,
+      "checkin_level": 3,
       "penalty_paid": 4.714184,
       "pending_orders": [],
       "positions": {
@@ -372,9 +381,9 @@
       "unsettled": []
     },
     "B": {
-      "ai_cost": 0.87697,
+      "ai_cost": 0.92583,
       "cash": 423.64204,
-      "checkin_level": 2,
+      "checkin_level": 3,
       "penalty_paid": 5.89918,
       "pending_orders": [],
       "positions": {
@@ -390,9 +399,9 @@
       "unsettled": []
     },
     "C": {
-      "ai_cost": 1.001834,
+      "ai_cost": 1.051258,
       "cash": 496.317413,
-      "checkin_level": 3,
+      "checkin_level": 4,
       "penalty_paid": 0.411788,
       "pending_orders": [],
       "positions": {},
@@ -402,34 +411,27 @@
       "unsettled": []
     },
     "D": {
-      "ai_cost": 0.895964,
-      "cash": 424.982607,
-      "checkin_level": 3,
-      "penalty_paid": 0.08575,
-      "pending_orders": [
-        {
-          "client_id": "D-dfce094f3f4d",
-          "confidence": 3,
-          "limit_price": 262.0,
-          "order_id": "614a6f70-8f62-4560-9fe0-84c9166164d3",
-          "penalty_pct": 0.0005,
+      "ai_cost": 0.947312,
+      "cash": 425.449101,
+      "checkin_level": 4,
+      "penalty_paid": 0.122493,
+      "pending_orders": [],
+      "positions": {
+        "IWM": {
+          "cost_basis": 73.522306,
           "qty": 0.2824,
-          "reserved_cash": 73.9888,
-          "side": "buy",
-          "submitted": "2026-12-31T15:29:10.873504-05:00",
-          "symbol": "IWM"
+          "reserved_qty": 0.0
         }
-      ],
-      "positions": {},
+      },
       "realized_pnl": -1.028593,
-      "reserved": 73.9888,
-      "trades": 2,
+      "reserved": 0.0,
+      "trades": 3,
       "unsettled": []
     },
     "E": {
-      "ai_cost": 0.939422,
+      "ai_cost": 0.982514,
       "cash": 4.903114,
-      "checkin_level": 3,
+      "checkin_level": 2,
       "penalty_paid": 0.914199,
       "pending_orders": [],
       "positions": {
